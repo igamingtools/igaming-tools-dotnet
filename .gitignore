@@ -1,0 +1,9 @@
+bin/
+obj/
+*.nupkg
+*.snupkg
+TestResults/
+.vs/
+*.user
+.env
+artifacts/
