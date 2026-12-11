@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>IGamingTools</RootNamespace>
+    <AssemblyName>IGamingTools.Client</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <PackageId>IGamingTools.Client</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>iGaming Tools</Authors>
+    <Description>Read-only .NET client for the iGaming Tools REST API: online slot specs read from live demos and checked with OCR, game studios with licence numbers, gambling regulators and industry news.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://i-gaming.tools/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/igamingtools/igaming-tools-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>igaming slots rtp data-api api-client</PackageTags>
+    <Copyright>Copyright (c) 2026 iGaming Tools</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="IGamingTools.Tests" />
+  </ItemGroup>
+
+</Project>
